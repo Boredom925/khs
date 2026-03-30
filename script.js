@@ -6,9 +6,10 @@ const API_BASE = 'https://khs-backend.vercel.app/api';
 // ─── CONFIG: Change this to your Vercel URL after deploying ──────
 //const API_BASE = 'https://your-project.vercel.app/api';
 // During local dev: const API_BASE = 'http://localhost:5000/api';
-
-const SCHOOL_LAT = 22.5786;
-const SCHOOL_LNG = 88.4195;
+//22.5786
+//88.4195
+const SCHOOL_LAT = 22.663551;
+const SCHOOL_LNG = 88.376808;
 const MAX_DISTANCE_KM = 5;
 
 let userDistanceKm = null;
