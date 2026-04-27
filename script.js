@@ -8,8 +8,8 @@ const API_BASE = 'https://khs-backend.vercel.app/api';
 // During local dev: const API_BASE = 'http://localhost:5000/api';
 //22.5786
 //88.4195
-const SCHOOL_LAT = 22.663551;
-const SCHOOL_LNG = 88.376808;
+const SCHOOL_LAT = 22.513506;
+const SCHOOL_LNG = 88.402034;
 const MAX_DISTANCE_KM = 5;
 
 let userDistanceKm = null;
